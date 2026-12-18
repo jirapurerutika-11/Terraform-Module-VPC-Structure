@@ -1,4 +1,4 @@
-# terraform-module-vpc
+# Terraform-Module-VPC-Structure
 
 A reusable Terraform module for creating and managing an AWS VPC.
 
@@ -17,7 +17,7 @@ This module creates an AWS VPC with configurable CIDR blocks, enabled DNS suppor
 
 ```hcl
 module "vpc" {
-  source = "git::https://github.com/chiddarwargauri/terraform-module-vpc.git?ref=v1.0.0"
+  source = "git::?ref=v1.0.0"https://github.com/jirapurerutika-11/Terraform-Module-VPC-Structure.git
 
   cidr_block = "10.0.0.0/16"
   vpc_name   = "myapp-dev-vpc"
@@ -62,5 +62,5 @@ v1.0.0
 To use a specific version of this module:
 
 ```hcl
-source = "git::https://github.com/chiddarwargauri/terraform-module-vpc.git?ref=v1.0.0"
+source = "git::https://github.com/jirapurerutika-11/Terraform-Module-VPC-Structure.git?ref=v1.0.0"
 ```
